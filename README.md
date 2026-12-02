@@ -15,18 +15,20 @@ Produces two outputs in a single assessment run:
 
 | Category | Checks |
 |---|---|
-| OWD Analysis | 5 |
+| OWD Analysis | 11 |
 | Role Hierarchy | 8 |
 | Territory Management | 5 |
-| Sharing Rules | 10 |
-| Manual Sharing | 4 |
-| Apex Sharing | 7 |
+| Sharing Rules | 13 |
+| Manual Sharing | 9 |
+| Apex Sharing | 16 |
+| Flow & Automation Sharing | 6 |
 | Record Teams | 3 |
-| Groups & Queues | 7 |
-| Permission Bypasses | 15 |
-| Implicit Sharing | 3 |
-| External & Guest Access | 4 |
-| **Total** | **71** |
+| Groups & Queues | 9 |
+| Permission Bypasses | 29 |
+| Implicit Sharing | 4 |
+| External & Guest Access | 23 |
+| User Sharing | 6 |
+| **Total** | **143** |
 
 ## Key Findings This Tool Surfaces
 
@@ -91,6 +93,14 @@ Opens React on `http://localhost:3000`, Express on `http://localhost:3001`.
 
 ## What's New
 
+### November–December 2026 (143 checks)
+- Added **User Sharing** category (6 checks): user sharing model enabled detection, user visibility settings, portal user sharing exposure, sharing set coverage gaps, external OWD on User object, and high external user counts without sharing controls
+- Added **Flow & Automation Sharing** category (6 checks): record-triggered flows running in system context on Private OWD objects, flows with DML on sharing-sensitive objects without explicit sharing enforcement, Process Builder (legacy) still active on Private OWD objects
+- Added 4 portal-user/Aura accuracy-improved checks to External & Guest Access: Aura component guest access, portal user role hierarchy gaps, Experience Cloud guest profile OWD bypass, sharing set on objects with conflicting OWD
+- Added 13 Aura/Experience Cloud checks across OWD Analysis, Permission Bypasses, External & Guest Access: @AuraEnabled without sharing, guest user @AuraEnabled exposure, Aura on inactive sites, Knowledge/file guest visibility, login IP restrictions for portal profiles
+- Added 11 guest access and @AuraEnabled sharing checks ported from Tech Debt Assessor
+- Bug fixes: two silent-finding bugs resolved in post-deploy audit (external-access endpoint missing closing bracket; two checks not pushing findings to results array)
+
 ### October 2026 (71 checks)
 - Added 7 new checks from Salesforce Winter '27 Best Practices (Abbott Laboratories edition):
   - **Sharing Rules:** Scoping rules inventory — confirm not used as sole security boundary
@@ -119,4 +129,4 @@ Opens React on `http://localhost:3000`, Express on `http://localhost:3001`.
 
 ## Related
 
-- [SF Tech Debt Assessor](https://github.com/sbilgram-lgtm/sf-tech-debt-assessor) — 402-check Salesforce org health assessment across 23 categories
+- [SF Tech Debt Assessor](https://github.com/sbilgram-lgtm/sf-tech-debt-assessor) — 481-check Salesforce org health assessment across 25 categories
