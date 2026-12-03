@@ -28,7 +28,7 @@ Produces two outputs in a single assessment run:
 | Implicit Sharing | 4 |
 | External & Guest Access | 23 |
 | User Sharing | 6 |
-| **Total** | **143** |
+| **Total** | **138** |
 
 ## Key Findings This Tool Surfaces
 
@@ -93,7 +93,7 @@ Opens React on `http://localhost:3000`, Express on `http://localhost:3001`.
 
 ## What's New
 
-### November–December 2026 (143 checks)
+### November–December 2026 (138 checks)
 - Added **User Sharing** category (6 checks): user sharing model enabled detection, user visibility settings, portal user sharing exposure, sharing set coverage gaps, external OWD on User object, and high external user counts without sharing controls
 - Added **Flow & Automation Sharing** category (6 checks): record-triggered flows running in system context on Private OWD objects, flows with DML on sharing-sensitive objects without explicit sharing enforcement, Process Builder (legacy) still active on Private OWD objects
 - Added 4 portal-user/Aura accuracy-improved checks to External & Guest Access: Aura component guest access, portal user role hierarchy gaps, Experience Cloud guest profile OWD bypass, sharing set on objects with conflicting OWD
